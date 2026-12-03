@@ -43,3 +43,52 @@ Projenin devamında aşağıdaki çalışmaların gerçekleştirilmesi planlıyo
  Proje Durumu
 
 Projenin veritabanı oluşturma ve temel tablo tasarımı aşaması tamamladım.
+## 2. Hafta – 03.12.2026
+
+Bu hafta veritabanı projesinin Python ile geliştirilmesine başladım. Projenin daha düzenli ve geliştirilebilir olması için dosyaları görevlerine göre farklı klasörlere ayırdım.
+
+### Adım 1 – Core Klasörünün Oluşturulması
+
+- `core/database.py` dosyasını oluşturdum.
+- Python ile MySQL arasındaki bağlantıyı sağlayacak fonksiyonu hazırladım.
+- Veritabanı parolasının kod içerisinde açık şekilde bulunmaması için getpass kullandım.
+
+### Adım 2 – Kütüphane Gereksinimlerinin Belirlenmesi
+
+- `requirements.txt` dosyasını oluşturdum.
+- MySQL bağlantısı için gerekli olan mysql-connector-python kütüphanesini tanımladım.
+
+### Adım 3 – Vatandaş İşlemlerinin Hazırlanması
+
+- `src` klasörünü oluşturdum.
+- `src/vatandas.py` dosyasını ekledim.
+- Yeni vatandaş kaydı oluşturma ve kayıtlı vatandaşları listeleme fonksiyonlarını hazırladım.
+
+### Adım 4 – Atık Teslimatı ve Puan Hesaplama
+
+- `src/atik.py` dosyasını oluşturdum.
+- Atık teslimatlarının veritabanına kaydedilmesi için gerekli fonksiyonu hazırladım.
+- Atık türüne ve miktarına göre puan hesaplama işlemini ekledim.
+- Geçersiz atık miktarları için kontrol mekanizması oluşturdum.
+
+### Adım 5 – Proje Dokümantasyonu
+
+- `doc` klasörünü oluşturdum.
+- `gelistirme_gunlugu.md` dosyasına haftalık çalışmaları ve geliştirme aşamalarını ekledim.
+
+### Güncel Proje Durumu
+
+- [x] Veritabanı ve 8 tablonun oluşturulması
+- [x] Core klasörünün oluşturulması
+- [x] Src klasörünün oluşturulması
+- [x] Vatandaş işlemlerinin hazırlanması
+- [x] Atık işlemlerinin hazırlanması
+- [x] Doc klasörünün oluşturulması
+- [ ] Ödül işlemlerinin hazırlanması
+- [ ] Toplama noktası işlemlerinin hazırlanması
+- [ ] CLI dosyasının oluşturulması
+- [ ] Main dosyasının oluşturulması
+- [ ] Python ve MySQL bağlantısının test edilmesi
+- [ ] Uygulamanın genel çalışma testlerinin yapılması
+
+Python kodlarının hazırlanmasına devam edilmektedir. Hazırlanan fonksiyonların çalışma testleri henüz gerçekleştirilmemiştir.
