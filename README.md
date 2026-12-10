@@ -92,3 +92,38 @@ Bu hafta veritabanı projesinin Python ile geliştirilmesine başladım. Projeni
 - [ ] Uygulamanın genel çalışma testlerinin yapılması
 
 Python kodlarının hazırlanmasına devam edilmektedir. Hazırlanan fonksiyonların çalışma testleri henüz gerçekleştirilmemiştir.
+## 3. Hafta – Proje Geliştirmeleri (10.12.2026)
+
+Bu hafta veritabanı şemasının iyileştirilmesine, Python modüllerinin geliştirilmesine ve sistemin bütünleşik bir yapıya kavuşturulmasına odaklanılmıştır.
+
+### Gerçekleştirilen Çalışmalar
+
+- **schema.sql:** Tekrarlanan tablo tanımı kaldırıldı ve veritabanı şeması düzenlendi.
+- **odul.py:** Vatandaş puanlarının hesaplanması, ödül kataloğunun ve ödül taleplerinin listelenmesi için gerekli fonksiyonlar oluşturuldu.
+- **toplama.py:** Toplama noktalarının, doluluk oranlarının, personellerin ve araçların listelenmesi için gerekli sorgular hazırlandı.
+- **cli.py:** Sistemin temel modüllerini birleştiren terminal tabanlı kullanıcı menüsü oluşturuldu.
+- **main.py:** Uygulamanın merkezi başlangıç noktası hazırlandı.
+- **gelistirme_gunlugu.md:** Haftalık geliştirme süreci kayıt altına alındı.
+
+### Kullanılan SQL Yapıları
+
+- INNER JOIN
+- LEFT JOIN
+- SUM
+- COALESCE
+- WHERE
+- ORDER BY
+- INSERT INTO
+- SELECT
+
+### Sonraki Geliştirme Hedefleri
+
+- MySQL ve Python bağlantısının test edilmesi.
+- Örnek verilerin oluşturulması.
+- Ödül talebi oluşturma mekanizmasının geliştirilmesi.
+- Araç atama ve doluluk güncelleme işlemlerinin eklenmesi.
+- Veri bütünlüğü kontrollerinin gerçekleştirilmesi.
+- Sistem testleri ve hata düzeltmeleri.
+- Projenin teslim sürümünün hazırlanması.
+
+Temel yazılım modülleri oluşturulmuş olup sistemin çalışma testleri henüz tamamlanmamıştır.
