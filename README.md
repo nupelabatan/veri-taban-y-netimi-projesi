@@ -1,129 +1,91 @@
-# Veritabanı Yönetimi Projesi – Akıllı Geri Dönüşüm ve Atık Yönetimi Sistemi
-Sürdürülebilir atık yönetimi, vatandaş puan teşvik sistemi ve toplama noktaları takibi için geliştirilmiş veri tabanı projesidir
-Bu proje, şehir genelindeki geri dönüşüm süreçlerini otomatize etmek, vatandaşların atık teslimatlarını puan tabanlı bir ödül sistemiyle teşvik etmek ve toplama noktalarının doluluk/operasyon durumlarını takip etmek amacıyla tasarlanmış bir veritabanı yönetim sistemidir.
+# Akıllı Geri Dönüşüm ve Atık Yönetimi Sistemi
 
-## Projenin Amacı
-- Vatandaşların geri dönüşüme katılımını artırmak için puan ve ödül mekanizması sunmak
-- Atık türlerine göre puan hesaplamalarını veritabanı seviyesinde hesaplamak
-- Toplama noktaları, sahadaki personeller ve araçların takibini sağlamak
+## 1. Proje Hakkında
 
-## Veritabanı Tabloları
-1. **Vatandaslar:** Sisteme kayıtlı kullanıcı bilgileri ve güncel puan bakiyeleri
-2. **ToplamaNoktalari:** Şehirdeki konteyner ve toplama merkezlerinin konum ve durum bilgileri
-3. **AtikTurleri:** Plastik, cam, kağıt, pil gibi atık kategorileri ve kg/puan katsayıları
-4. **AtikTeslimati:** Vatandaşların yaptığı atık teslimatları ve kazanılan puan kayıtları
-5. **OdulKatalogu:** Puanlarla alınabilecek hediye/indirim kuponlarının listesi
-6. **OdulTalepleri:** Vatandaşların puan harcayarak oluşturduğu ödül siparişleri
-7. **Personeller:** Toplama noktalarında görevli saha personel bilgileri
-8. **ToplamaAraclari:** Atıkları toplayan araçların ve sorumlu personellerin kaydı
- Kullanılan Teknolojiler
+Akıllı Geri Dönüşüm ve Atık Yönetimi Sistemi, geri dönüştürülebilir atıkların kayıt altına alınmasını, vatandaşların geri dönüşüme teşvik edilmesini ve atık toplama süreçlerinin yönetilmesini amaçlayan ilişkisel veritabanı tabanlı bir yazılım projesidir.
 
-- MySQL
-- MySQL Workbench
+Proje, Veri Tabanı Yönetimi dersi kapsamında Python ve MySQL teknolojileri kullanılarak geliştirilmiştir.
 
-5. Gerçekleştirilen Çalışmalar
+## 2. Projenin Amaçları
 
-- Veritabanı oluşturdum.
-- 8 temel veritabanı tablosu hazırlayıp SQL kodlarını yükledim.
-- Tablolar arasında birincil anahtar (Primary Key) yapıları oluşturdum.
-- İlgili tablolar arasında yabancı anahtar (Foreign Key) bağlantıları kurdum.
-- Veritabanı oluşturma kodları "schema.sql" dosyasına kaydedip yükledim.
-- 
-Projenin Aşamaları
+- Vatandaş bilgilerinin merkezi bir veritabanında saklanması.
+- Atık teslimatlarının kayıt altına alınması.
+- Atık türüne ve miktarına göre puan hesaplanması.
+- Puan tabanlı ödül sisteminin oluşturulması.
+- Toplama noktalarının doluluk oranlarının takip edilmesi.
+- Öncelikli toplama noktalarının belirlenmesi.
+- Personel ve toplama araçlarının yönetilmesi.
+- SQL sorguları aracılığıyla sistem raporlarının oluşturulması.
 
-Projenin devamında aşağıdaki çalışmaların gerçekleştirilmesi planlıyorum.
+## 3. Kullanılan Teknolojiler
 
-- Örnek verilerin veritabanına eklenmesi.
-- Veri ekleme, silme, güncelleme ve listeleme sorgularının hazırlanması.
-- İlişkili tablolar üzerinde JOIN sorgularının oluşturulması.
-- Trigger yapılarının geliştirilmesi.
-- ER diyagramının hazırlanması.
-- Veritabanının test edilmesi.
+| Teknoloji | Kullanım amacı |
+|---|---|
+| Python | Uygulama geliştirme |
+| MySQL | İlişkisel veritabanı yönetimi |
+| MySQL Workbench | Veritabanı tasarımı ve sorgulama |
+| MySQL Connector/Python | Python ve MySQL bağlantısı |
+| SQL | Veri tanımlama, işleme ve raporlama |
+| GitHub | Sürüm kontrolü ve proje dokümantasyonu |
+| CLI | Terminal tabanlı kullanıcı arayüzü |
 
- Proje Durumu
+## 4. Sistem Mimarisi
 
-Projenin veritabanı oluşturma ve temel tablo tasarımı aşaması tamamladım.
-## 2. Hafta – 03.12.2026
+Proje modüler yazılım mimarisi kullanılarak geliştirilmiştir.
 
-Bu hafta veritabanı projesinin Python ile geliştirilmesine başladım. Projenin daha düzenli ve geliştirilebilir olması için dosyaları görevlerine göre farklı klasörlere ayırdım.
+- **Core:** Veritabanı bağlantı yönetimi.
+- **Src:** Vatandaş, atık, ödül ve toplama işlemleri.
+- **Doc:** Proje dokümantasyonu, geliştirme günlüğü ve test raporu.
+- **CLI:** Kullanıcı menüsü ve işlem yönlendirmeleri.
+- **Main:** Uygulamanın başlangıç noktası.
 
-### Adım 1 – Core Klasörünün Oluşturulması
+## 5. Veritabanı Tasarımı
 
-- `core/database.py` dosyasını oluşturdum.
-- Python ile MySQL arasındaki bağlantıyı sağlayacak fonksiyonu hazırladım.
-- Veritabanı parolasının kod içerisinde açık şekilde bulunmaması için getpass kullandım.
+Sistem sekiz ilişkisel veritabanı tablosundan oluşmaktadır.
 
-### Adım 2 – Kütüphane Gereksinimlerinin Belirlenmesi
+| Tablo | Açıklama |
+|---|---|
+| Vatandaslar | Vatandaş bilgileri |
+| AtikTurleri | Atık türleri ve puan değerleri |
+| ToplamaNoktalari | Atık toplama merkezleri |
+| AtikTeslimati | Atık teslimat kayıtları |
+| OdulKatalogu | Ödüller ve stok bilgileri |
+| OdulTalepleri | Vatandaşların ödül talepleri |
+| Personeller | Personel bilgileri |
+| ToplamaAraclari | Araç bilgileri ve görevlendirmeler |
 
-- `requirements.txt` dosyasını oluşturdum.
-- MySQL bağlantısı için gerekli olan mysql-connector-python kütüphanesini tanımladım.
+Tablolar arasında PRIMARY KEY ve FOREIGN KEY ilişkileri kullanılarak veri bütünlüğünün korunması amaçlanmıştır.
 
-### Adım 3 – Vatandaş İşlemlerinin Hazırlanması
+### Tablolar Arasındaki İlişkiler
 
-- `src` klasörünü oluşturdum.
-- `src/vatandas.py` dosyasını ekledim.
-- Yeni vatandaş kaydı oluşturma ve kayıtlı vatandaşları listeleme fonksiyonlarını hazırladım.
+| Ana tablo | İlişkili tablo | İlişki |
+|---|---|---|
+| Vatandaslar | AtikTeslimati | 1:N |
+| AtikTurleri | AtikTeslimati | 1:N |
+| ToplamaNoktalari | AtikTeslimati | 1:N |
+| Vatandaslar | OdulTalepleri | 1:N |
+| OdulKatalogu | OdulTalepleri | 1:N |
+| Personeller | ToplamaAraclari | 1:N |
+| ToplamaNoktalari | ToplamaAraclari | 1:N |
 
-### Adım 4 – Atık Teslimatı ve Puan Hesaplama
+## 6. Sistem Fonksiyonları
 
-- `src/atik.py` dosyasını oluşturdum.
-- Atık teslimatlarının veritabanına kaydedilmesi için gerekli fonksiyonu hazırladım.
-- Atık türüne ve miktarına göre puan hesaplama işlemini ekledim.
-- Geçersiz atık miktarları için kontrol mekanizması oluşturdum.
+### Vatandaş ve Atık İşlemleri
 
-### Adım 5 – Proje Dokümantasyonu
+1. Vatandaş kaydetme
+2. Vatandaşları listeleme
+3. Atık teslimatı oluşturma
+4. Vatandaş puanını sorgulama
 
-- `doc` klasörünü oluşturdum.
-- `gelistirme_gunlugu.md` dosyasına haftalık çalışmaları ve geliştirme aşamalarını ekledim.
+### Ödül İşlemleri
 
-### Güncel Proje Durumu
+5. Ödül kataloğunu listeleme
+6. Ödül taleplerini listeleme
+7. Ödül talebi oluşturma
 
-- [x] Veritabanı ve 8 tablonun oluşturulması
-- [x] Core klasörünün oluşturulması
-- [x] Src klasörünün oluşturulması
-- [x] Vatandaş işlemlerinin hazırlanması
-- [x] Atık işlemlerinin hazırlanması
-- [x] Doc klasörünün oluşturulması
-- [ ] Ödül işlemlerinin hazırlanması
-- [ ] Toplama noktası işlemlerinin hazırlanması
-- [ ] CLI dosyasının oluşturulması
-- [ ] Main dosyasının oluşturulması
-- [ ] Python ve MySQL bağlantısının test edilmesi
-- [ ] Uygulamanın genel çalışma testlerinin yapılması
+### Toplama ve Araç İşlemleri
 
-Python kodlarının hazırlanmasına devam edilmektedir. Hazırlanan fonksiyonların çalışma testleri henüz gerçekleştirilmemiştir.
-## 3. Hafta – Proje Geliştirmeleri (10.12.2026)
-
-Bu hafta veritabanı şemasının iyileştirilmesine, Python modüllerinin geliştirilmesine ve sistemin bütünleşik bir yapıya kavuşturulmasına odaklanılmıştır.
-
-### Gerçekleştirilen Çalışmalar
-
-- **schema.sql:** Tekrarlanan tablo tanımı kaldırıldı ve veritabanı şeması düzenlendi.
-- **odul.py:** Vatandaş puanlarının hesaplanması, ödül kataloğunun ve ödül taleplerinin listelenmesi için gerekli fonksiyonlar oluşturuldu.
-- **toplama.py:** Toplama noktalarının, doluluk oranlarının, personellerin ve araçların listelenmesi için gerekli sorgular hazırlandı.
-- **cli.py:** Sistemin temel modüllerini birleştiren terminal tabanlı kullanıcı menüsü oluşturuldu.
-- **main.py:** Uygulamanın merkezi başlangıç noktası hazırlandı.
-- **gelistirme_gunlugu.md:** Haftalık geliştirme süreci kayıt altına alındı.
-
-### Kullanılan SQL Yapıları
-
-- INNER JOIN
-- LEFT JOIN
-- SUM
-- COALESCE
-- WHERE
-- ORDER BY
-- INSERT INTO
-- SELECT
-
-### Sonraki Geliştirme Hedefleri
-
-- MySQL ve Python bağlantısının test edilmesi.
-- Örnek verilerin oluşturulması.
-- Ödül talebi oluşturma mekanizmasının geliştirilmesi.
-- Araç atama ve doluluk güncelleme işlemlerinin eklenmesi.
-- Veri bütünlüğü kontrollerinin gerçekleştirilmesi.
-- Sistem testleri ve hata düzeltmeleri.
-- Projenin teslim sürümünün hazırlanması.
-
-Temel yazılım modülleri oluşturulmuş olup sistemin çalışma testleri henüz tamamlanmamıştır.
+8. Toplama noktalarını listeleme
+9. Öncelikli toplama noktalarını listeleme
+10. Personelleri listeleme
+11. Toplama araç
