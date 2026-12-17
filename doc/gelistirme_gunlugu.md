@@ -59,3 +59,51 @@ Veritabanı tabloları MySQL Workbench üzerinde oluşturulmuştur. Python fonks
 ### Mevcut Durum
 
 Veritabanı şeması düzenlendi ve temel Python modüllerinin entegrasyonu gerçekleştirildi. MySQL bağlantı testleri, örnek veri girişleri, ödül talebi oluşturma, araç atama ve sistemin çalışma testleri sonraki aşamalarda gerçekleştirilecektir.
+## 4. Hafta – 17.12.2026
+
+### Adım 1 – Veritabanı Bağlantısının İyileştirilmesi
+
+`core/database.py` dosyası güncellendi. Program çalışırken MySQL parolasının tekrar tekrar girilmesini önleyen parola yönetimi ve bağlantı hatası kontrolü eklendi.
+
+### Adım 2 – Örnek Verilerin Hazırlanması
+
+`sample_data.sql` dosyası oluşturuldu. Sekiz ilişkisel veritabanı tablosu için toplam 22 örnek kayıt hazırlandı.
+
+### Adım 3 – Ödül Yönetiminin Geliştirilmesi
+
+Vatandaşların biriktirdikleri puanlarla ödül talep edebilmesi için gerekli fonksiyonlar oluşturuldu. Puan yeterliliği, stok kontrolü ve veri bütünlüğü mekanizmaları eklendi.
+
+### Adım 4 – Toplama Yönetiminin Geliştirilmesi
+
+Toplama araçlarına personel ve toplama noktası atanması, toplama noktalarının doluluk oranlarının güncellenmesi ve kayıt doğrulama işlemleri eklendi.
+
+### Adım 5 – Kullanıcı Menüsünün Güncellenmesi
+
+Terminal kullanıcı arayüzü üç ana kategori altında düzenlendi. Yeni fonksiyonlar sisteme entegre edilerek toplam 13 işlemden oluşan kullanıcı menüsü hazırlandı.
+
+### Adım 6 – SQL Raporlama Sorguları
+
+`queries.sql` dosyası oluşturuldu. Vatandaşlar, atık türleri, ödüller, toplama noktaları ve genel sistem performansına yönelik 12 farklı SQL raporlama sorgusu hazırlandı.
+
+### Adım 7 – Sistem Testleri
+
+- MySQL Workbench üzerinden sekiz tablo doğrulandı.
+- 22 örnek veri başarıyla yüklendi.
+- SQL raporlama dosyası çalıştırıldı.
+- Genel performans raporunun beklenen sonuçlarla eşleştiği doğrulandı.
+- Python bağlantı kütüphanesi başarıyla kuruldu.
+- Ana program ve kullanıcı menüsü çalıştırıldı.
+- Python–MySQL bağlantısı doğrulandı.
+- Vatandaş kayıtları uygulama üzerinden başarıyla listelendi.
+
+### Adım 8 – Test Raporu
+
+Gerçekleştirilen testler ve elde edilen sonuçlar `doc/test_raporu.md` dosyasında kayıt altına alındı.
+
+## Genel Sonuç
+
+Dört haftalık geliştirme süreci sonunda ilişkisel veritabanı tasarımı, Python uygulama modülleri, terminal kullanıcı arayüzü ve SQL raporlama bileşenleri oluşturuldu.
+
+Sistemin temel kurulum, bağlantı ve sorgulama testleri başarıyla gerçekleştirildi. Diğer kullanıcı menüsü fonksiyonlarının ayrı ayrı çalışma testleri yapılmadı.
+
+Projenin planlanan temel geliştirme aşaması tamamlandı.
